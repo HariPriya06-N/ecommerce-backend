@@ -50,11 +50,4 @@ public class ExcelRController {
 	    return excelrService.sendWhatsAppMessage(request.getMessage());
 	}
 
-	
-//	@PostMapping("/send-whatsapp")
-//    public String sendWhatsApp(@RequestParam String to, @RequestParam String message) {
-//        return excelrService.sendWhatsAppMessage(to, message);
-//    }
-
-
 	}

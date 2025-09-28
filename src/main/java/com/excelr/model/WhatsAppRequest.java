@@ -12,7 +12,5 @@ import lombok.ToString;
 @AllArgsConstructor
 @ToString
 public class WhatsAppRequest {
-//	private String to;
     private String message;
-
 }

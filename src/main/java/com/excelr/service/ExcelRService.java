@@ -65,20 +65,6 @@ public class ExcelRService {
 	        }
 	    }
 
-	    
-//	    @Value("${twilio.from.whatsapp}")
-//	    private String fromNumber;
-	//
-//	    public String sendWhatsAppMessage(String toNumber, String text) {
-//	        Message message = Message.creator(
-//	            new PhoneNumber("whatsapp:" + toNumber),
-//	            new PhoneNumber(fromNumber),
-//	            text
-//	        ).create();
-	//
-//	        return message.getSid();
-//	    }
-
 	}
 
 
