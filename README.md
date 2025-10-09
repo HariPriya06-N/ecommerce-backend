@@ -8,7 +8,7 @@
 ### ⚙️ Tech Stack
 - Spring Boot (Java)
 - RESTful API Development
-- Spring Data JPA & Hibernate
+- Spring Data JPA 
 - MySQL Database
 - Razorpay Payment Integration
 - WhatsApp Notification API
