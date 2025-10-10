@@ -48,7 +48,7 @@ public class ExcelRService {
 	    private String fromNumber;
 
 	    @Value("${twilio.certified.number}")
-	    private String certifiedToNumber;  // ✅ only one fixed number
+	    private String certifiedToNumber;  
 
 	    public String sendWhatsAppMessage(String text) {
 	        try {
@@ -64,6 +64,9 @@ public class ExcelRService {
 	            return "Failed: " + e.getMessage();
 	        }
 	    }
+		 public void registerUser(Login login) {
+        loginRepo.save(login); 
+    }
 
 	}
 
